@@ -9,3 +9,7 @@ def Suma (a ,b):
 print(Suma(4 ,5))
 
 
+def Resta (a, b):
+    return a-b
+
+print(Resta(12,4))
