@@ -13,3 +13,8 @@ def Resta (a, b):
     return a-b
 
 print(Resta(12,4))
+
+
+def Division(a, b):
+    return a/b
+
