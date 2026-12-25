@@ -17,4 +17,6 @@ print(Resta(12,4))
 
 def Division(a, b):
     return a/b
+def Multiplacacion(a, b):
+    return a * b
 
